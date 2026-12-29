@@ -1,0 +1,51 @@
+{
+  "overlap_removed": {
+    "SMS-UCI": 0,
+    "SMS-Super": 4378,
+    "Email-SA": 0,
+    "Email-Enron": 2,
+    "Email-Ling": 0
+  },
+  "datasets": {
+    "SMS-UCI": {
+      "task": "sms",
+      "raw_rows": 5572,
+      "rows": 5156,
+      "spam": 642,
+      "ham": 4514,
+      "spam_share": 0.1245
+    },
+    "SMS-Super": {
+      "task": "sms",
+      "raw_rows": 67010,
+      "rows": 62529,
+      "spam": 25677,
+      "ham": 36852,
+      "spam_share": 0.4106
+    },
+    "Email-SA": {
+      "task": "email",
+      "raw_rows": 6045,
+      "rows": 5912,
+      "spam": 1804,
+      "ham": 4108,
+      "spam_share": 0.3051
+    },
+    "Email-Enron": {
+      "task": "email",
+      "raw_rows": 11027,
+      "rows": 10533,
+      "spam": 2955,
+      "ham": 7578,
+      "spam_share": 0.2805
+    },
+    "Email-Ling": {
+      "task": "email",
+      "raw_rows": 2893,
+      "rows": 2876,
+      "spam": 468,
+      "ham": 2408,
+      "spam_share": 0.1627
+    }
+  }
+}

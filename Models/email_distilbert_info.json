@@ -1,0 +1,19 @@
+{
+  "task": "email",
+  "model_name": "distilbert-base-uncased (fine-tuned)",
+  "threshold": 0.5,
+  "max_len": 256,
+  "epochs": 3,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "train_size": 4728,
+  "val_size": 592,
+  "test_size": 592,
+  "best_val_f1": 0.9809,
+  "accuracy": 0.9882,
+  "precision": 0.978,
+  "recall": 0.9834,
+  "f1": 0.9807,
+  "fpr": 0.0097,
+  "roc_auc": 0.9994
+}

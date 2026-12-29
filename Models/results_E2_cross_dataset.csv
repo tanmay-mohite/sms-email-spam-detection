@@ -1,0 +1,46 @@
+Task,Model,Train data,Test data,Accuracy,Precision,Recall,F1,FPR,ROC_AUC
+sms,MultinomialNB,SMS-UCI,SMS-Super,0.6034,0.9922,0.0345,0.0667,0.0002,0.9255
+sms,LogisticRegression,SMS-UCI,SMS-Super,0.8175,0.975,0.5701,0.7195,0.0102,0.9692
+sms,LinearSVC,SMS-UCI,SMS-Super,0.7682,0.985,0.4423,0.6104,0.0047,0.966
+sms,RandomForest,SMS-UCI,SMS-Super,0.6162,0.9976,0.0655,0.1229,0.0001,0.9256
+sms,MultinomialNB,SMS-Super,SMS-UCI,0.9608,0.878,0.796,0.835,0.0157,0.9729
+sms,LogisticRegression,SMS-Super,SMS-UCI,0.9699,0.874,0.8863,0.8801,0.0182,0.9864
+sms,LinearSVC,SMS-Super,SMS-UCI,0.9781,0.9038,0.9221,0.9129,0.014,0.9921
+sms,RandomForest,SMS-Super,SMS-UCI,0.9672,0.9324,0.7944,0.8579,0.0082,0.9814
+email,MultinomialNB,Email-SA,Email-Enron,0.8383,0.8114,0.5519,0.657,0.05,0.8716
+email,LogisticRegression,Email-SA,Email-Enron,0.6682,0.4527,0.8738,0.5964,0.412,0.8449
+email,LinearSVC,Email-SA,Email-Enron,0.6635,0.4493,0.8829,0.5955,0.422,0.8545
+email,RandomForest,Email-SA,Email-Enron,0.6718,0.4521,0.8024,0.5784,0.3791,0.7755
+email,MultinomialNB,Email-SA,Email-Ling,0.9527,0.8915,0.8077,0.8475,0.0191,0.9665
+email,LogisticRegression,Email-SA,Email-Ling,0.7935,0.4391,0.9701,0.6045,0.2409,0.975
+email,LinearSVC,Email-SA,Email-Ling,0.8376,0.5006,0.9658,0.6594,0.1873,0.9721
+email,RandomForest,Email-SA,Email-Ling,0.8223,0.4762,0.9188,0.6273,0.1964,0.9387
+email,MultinomialNB,Email-Enron,Email-SA,0.6282,0.448,0.9407,0.6069,0.509,0.8738
+email,LogisticRegression,Email-Enron,Email-SA,0.377,0.328,0.9928,0.493,0.8934,0.9191
+email,LinearSVC,Email-Enron,Email-SA,0.4457,0.3538,0.9884,0.5211,0.7926,0.9201
+email,RandomForest,Email-Enron,Email-SA,0.525,0.3884,0.969,0.5546,0.6699,0.9024
+email,MultinomialNB,Email-Enron,Email-Ling,0.9607,0.8675,0.8953,0.8812,0.0266,0.9843
+email,LogisticRegression,Email-Enron,Email-Ling,0.8561,0.5311,0.985,0.6901,0.169,0.9907
+email,LinearSVC,Email-Enron,Email-Ling,0.8696,0.5569,0.9722,0.7082,0.1503,0.9805
+email,RandomForest,Email-Enron,Email-Ling,0.9211,0.7025,0.8932,0.7865,0.0735,0.9652
+email,MultinomialNB,Email-Ling,Email-SA,0.8797,0.9765,0.6208,0.7591,0.0066,0.9467
+email,LogisticRegression,Email-Ling,Email-SA,0.7177,0.5212,0.9207,0.6656,0.3715,0.9093
+email,LinearSVC,Email-Ling,Email-SA,0.7759,0.5844,0.9196,0.7146,0.2872,0.9201
+email,RandomForest,Email-Ling,Email-SA,0.8435,0.7055,0.8365,0.7654,0.1534,0.8915
+email,MultinomialNB,Email-Ling,Email-Enron,0.7808,0.9486,0.2311,0.3717,0.0049,0.9052
+email,LogisticRegression,Email-Ling,Email-Enron,0.7889,0.5995,0.7455,0.6646,0.1942,0.8362
+email,LinearSVC,Email-Ling,Email-Enron,0.8289,0.6803,0.736,0.7071,0.1349,0.858
+email,RandomForest,Email-Ling,Email-Enron,0.8204,0.7721,0.5103,0.6145,0.0587,0.8134
+sms,DistilBERT,SMS-UCI,SMS-UCI (own test split),0.9884,0.9677,0.9375,0.9524,0.0044,0.9984
+sms,DistilBERT,SMS-UCI,SMS-Super,0.928,0.995,0.8288,0.9043,0.0029,0.9945
+sms,DistilBERT,SMS-Super,SMS-Super (own test split),0.993,0.9937,0.9891,0.9914,0.0043,0.9991
+sms,DistilBERT,SMS-Super,SMS-UCI,0.9878,0.9531,0.9486,0.9508,0.0066,0.9972
+email,DistilBERT,Email-SA,Email-SA (own test split),0.9882,0.978,0.9834,0.9807,0.0097,0.9994
+email,DistilBERT,Email-SA,Email-Enron,0.7678,0.5521,0.913,0.6881,0.2889,0.9092
+email,DistilBERT,Email-SA,Email-Ling,0.8682,0.5558,0.9466,0.7004,0.147,0.9716
+email,DistilBERT,Email-Enron,Email-Enron (own test split),0.9924,0.9865,0.9865,0.9865,0.0053,0.9993
+email,DistilBERT,Email-Enron,Email-SA,0.6977,0.5025,0.9545,0.6584,0.415,0.8964
+email,DistilBERT,Email-Enron,Email-Ling,0.8206,0.4715,0.8483,0.6061,0.1848,0.9133
+email,DistilBERT,Email-Ling,Email-Ling (own test split),0.9965,0.9792,1.0,0.9895,0.0041,1.0
+email,DistilBERT,Email-Ling,Email-SA,0.6155,0.4395,0.9446,0.5999,0.529,0.9111
+email,DistilBERT,Email-Ling,Email-Enron,0.5294,0.3633,0.8998,0.5176,0.6151,0.8079

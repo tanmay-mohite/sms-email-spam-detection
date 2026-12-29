@@ -1,0 +1,13 @@
+{
+  "task": "sms",
+  "model_name": "LinearSVC",
+  "threshold": 0.5,
+  "train_size": 4124,
+  "test_size": 1032,
+  "accuracy": 0.9893,
+  "precision": 0.9756,
+  "recall": 0.9375,
+  "f1": 0.9562,
+  "fpr": 0.0033,
+  "roc_auc": 0.9974
+}
